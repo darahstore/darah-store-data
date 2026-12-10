@@ -307,7 +307,7 @@
     },
     {
   "id": "darah_docs",
-  "packageName": "com.darah.docs",
+  "packageName": "com.darah.docalarm",
   "categoryId": "productivity",
   "isGame": false,
   "name": "DARAH DOCS",
@@ -324,7 +324,7 @@
   "versionCode": 1,
   "sha256": "ضع_هنا_بصمة_SHA256_الحقيقية_لملف_APK",
   "repo": "darahstore/DARAH-DOCS",
-  "downloadUrl": "https://github.com/darahstore/darah-store-paid/releases/download/1.0.0/DarahDocAlarm-v1.0.0-release.apk",
+  "downloadUrl": "https://github.com/darahstore/darah-store-paid/releases/download/v1.0.0/DarahDocAlarm-v1.0.0-debug.apk",
   "isPaid": true,
   "originalPrice": 4.99,
   "currentPrice": 2.49,
