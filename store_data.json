@@ -306,8 +306,8 @@
       "isOnSale": false
     },
     {
-      "id": "darah_docs",
-      "packageName": "com.darah.docalarm",
+      "id": "noor_al_islam",
+      "packageName": "com.noor.islam",
       "categoryId": "productivity",
       "isGame": false,
       "name": "DARAH DOCS",
@@ -320,10 +320,10 @@
       "videoUrl": "",
       "size": "8.41 MB",
       "ageRating": "12+",
-      "versionCode": 1,
+      "versionCode": 441,
       "sha256":
-7a7394c81e56b3ac9e3186a102711402ded052e06c88392dd55625be39c8cff4,
-      "repo": "darahstore/DARAH-DOCS",
+dd75d5742d4d598a0fd8f1ccd12cc3cbbb45e201d010fb9d585e708ae120129a,
+      "repo": "darahstore/Allah",
       "downloadUrl": "https://github.com/darahstore/darah-store-data/releases/download/v1.0.0/NoorAlIslam-v1.0.0-build441.apk",
       "isPaid": true,
       "originalPrice": 4.99,
