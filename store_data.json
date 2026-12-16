@@ -306,6 +306,32 @@
       "isOnSale": false
     },
     {
+      "id": "darah_docs",
+      "packageName": "com.darah.docalarm",
+      "categoryId": "productivity",
+      "isGame": false,
+      "name": "DARAH DOCS",
+      "description": "لا تفوّت موعد تجديد وثائقك أبداً. تطبيق ذكي، آمن، ويعمل بدون إنترنت لتنبيهك بمواعيد انتهاء صلاحية وثائقك.",
+      "iconUrl": "https://raw.githubusercontent.com/darahstore/darah-store-data/main/images/noor_al_islam/icon.png",
+      "screenshots": [
+    "https://raw.githubusercontent.com/darahstore/darah-store-data/refs/heads/main/images/noor_al_islam/screen_1.png",
+    "https://raw.githubusercontent.com/darahstore/darah-store-data/refs/heads/main/images/noor_al_islam/screen_2.png"
+  ],
+      "videoUrl": "",
+      "size": "8.41 MB",
+      "ageRating": "12+",
+      "versionCode": 1,
+      "sha256": "dd75d5742d4d598a0fd8f1ccd12cc3cbbb45e201d010fb9d585e708ae120129a",
+      "repo": "darahstore/DARAH-DOCS",
+      "downloadUrl": null,
+      "isPaid": true,
+      "originalPrice": 4.99,
+      "currentPrice": 2.49,
+      "isOnSale": true,
+      "saleEndDate": "2026-12-31T23:59:59Z",
+      "paymentLink": "https://paypal.me/RiyadDarah/2.49"
+    },
+    {
       "id": "abqari",
       "packageName": "com.darah.abqari",
       "categoryId": "puzzle",
