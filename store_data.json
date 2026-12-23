@@ -306,6 +306,32 @@
       "isOnSale": false
     },
     {
+      "id": "darah_ruqyah",
+      "packageName": "com.darah.ruqyah",
+      "categoryId": "islamic",
+      "isGame": false,
+      "name": "DARAH Ruqyah",
+      "description": "سورة البقرة ورقية شرعية وأذكار وأدعية بأصوات متعددة، 30 لغة، برامج علاجية... كل هذا محفوظ للأبد داخل التطبيق.\n· بدون إنترنت نهائياً ودون الحاجة لتحميل شيء: يفتح ويشتغل فوراً في أي مكان.\n· بدون إعلانات ولا تتبع: خصوصية 100%.\n· القيمة: المحتوى باقٍ معك للأبد، وليس مجرد \"كاش\" يُمسح.\n\nSurah Al-Baqarah, authentic Ruqyah, adhkar and duas with multiple voices, 30 languages, therapeutic programs... all permanently stored inside the app.\n· Completely offline and no downloads needed: opens and works instantly anywhere.\n· No ads, no tracking: 100% privacy.\n· Value: the content stays with you forever, not just a cache that gets cleared.",
+      "iconUrl": "https://raw.githubusercontent.com/darahstore/darah-store-data/main/images/noor_al_islam/icon.png",
+      "screenshots": [
+    "https://raw.githubusercontent.com/darahstore/darah-store-data/refs/heads/main/images/noor_al_islam/screen_1.png",
+    "https://raw.githubusercontent.com/darahstore/darah-store-data/refs/heads/main/images/noor_al_islam/screen_2.png"
+  ],
+      "videoUrl": "",
+      "size": "1.5 GB",
+      "ageRating": "12+",
+      "versionCode": 1,
+      "sha256": "dd75d5742d4d598a0fd8f1ccd12cc3cbbb45e201d010fb9d585e708ae120129a",
+      "repo": "darahstore/DARAH-Ruqyah",
+      "downloadUrl": null,
+      "isPaid": true,
+      "originalPrice": 19.99,
+      "currentPrice": 9.99,
+      "isOnSale": true,
+      "saleEndDate": "2027-03-23T23:59:59Z",
+      "paymentLink": "https://paypal.me/RiyadDarah/9.99"
+    },  
+    {
       "id": "darah_docs",
       "packageName": "com.darah.docalarm",
       "categoryId": "productivity",
