@@ -296,12 +296,12 @@
         "https://raw.githubusercontent.com/darahstore/darah-store-data/refs/heads/main/images/noor_al_islam/screen_7.png"
       ],
       "videoUrl": "",
-      "size": "38 MB",
+      "size": "39 MB",
       "ageRating": "3+",
       "versionCode": 2,
-      "sha256": "acac6639e932ab2bfb4b225609cedb6dd96cc3e1a9ecc2d54d249a41afb9d535",
+      "sha256": "3ce4fcabb21131c026942185dcc1d60c0f4d4616e888eb82a65c49286a7aa678",
       "repo": "darahstore/darah-store-data",
-      "downloadUrl": "https://github.com/darahstore/darah-store-data/releases/download/v1.0.0/NoorAlIslam-v1.0.0-build1.apk",
+      "downloadUrl": "https://github.com/darahstore/darah-store-data/releases/download/v1.0.0/NoorAlIslam-v1.0.0-build2.apk",
       "isPaid": false,
       "isOnSale": false
     },
