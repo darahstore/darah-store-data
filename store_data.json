@@ -358,7 +358,7 @@
       "paymentLink": "https://paypal.me/RiyadDarah/2.49"
     },
     {
-      "id": "darah_docs",
+      "id": "waraq_notes",
       "packageName": "com.waraq.notes",
       "categoryId": "productivity",
       "isGame": false,
@@ -374,7 +374,7 @@
       "ageRating": "3+",
       "versionCode": 1,
       "sha256": "421baaf87c240bc9baa843a6c4a6a5be9cfd611521745950f04ed860a1702721",
-      "repo": "darahstore/DARAH-DOCS",
+      "repo": "darahstore/Notebook",
       "downloadUrl": null,
       "isPaid": true,
       "originalPrice": 4.99,
